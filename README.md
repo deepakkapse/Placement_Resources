@@ -206,6 +206,7 @@
   <li><a href="https://github.com/prasadgujar/low-level-design-primer">Low Level Design Primer</a></li>
   <li><a href="https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB">Distributed System Lecture series-Youtube</a></li>
   <li><a href="https://www.freecodecamp.org/news/systems-design-for-interviews/">System Design for Inerview-FreeCodeCamp</a></li>
+  <li><a href="https://github.com/design-gurus/grokking-system-design">Grokking System Design</a> - Free guide with system design question walkthroughs, patterns, deep dives, and cheat sheets</li>
   <li><a href=""></a></li>
   <li><a href=""></a></li>
   <li><a href=""></a></li>
