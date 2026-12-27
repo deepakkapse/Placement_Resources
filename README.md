@@ -22,6 +22,7 @@
   <li>https://resumeworded.com/score</li>
   <li>https://www.livecareer.com/resume/check</li>
   <li><a href="https://www.jobemerge.work">JobEmerge</a> - AI career copilot: job-fit test, 19-language resume translator, Markdown editor. One-time pricing, no auto-renewal.</li>
+  <li><a href="https://jobblynt.com/jobblynt/ats-resume-check/">JobBlynt</a> - Free ATS resume test: 15 fixed checks on a PDF, 10 on a text file.</li>
 </ol>
   
  
